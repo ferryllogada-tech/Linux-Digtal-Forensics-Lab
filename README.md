@@ -158,3 +158,26 @@ This practical demonstrates how ExifTool can be used to extract and examine meta
 It also demonstrates the importance of evidence preservation, cryptographic hashing and careful interpretation of metadata.
 
 The investigation is ongoing, with further examination of image metadata and additional forensic properties planned.
+
+
+
+---
+
+## Practical Screenshots
+
+### 1. Screenshot 1 – Evidence Identification and Hashing
+
+![Evidence Identification and Hashing](screenshots/20261210_162249_edited.jpg)
+
+### 2. Screenshot 2 – Creating Working Copies
+
+![Creating Working Copies](screenshots/20261210_162320_edited.jpg)
+
+### 3. Screenshot 3 – PNG Metadata Extraction
+
+![PNG Metadata Extraction](screenshots/20261210_162431.jpg)
+
+### 4. Screenshot 4 – Video Metadata Extraction
+
+![Video Metadata Extraction](screenshots/20261210_162616.jpg)
+
