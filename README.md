@@ -163,6 +163,8 @@ The investigation is ongoing, with further examination of image metadata and add
 
 ---
 
+---
+
 ## Practical Screenshots
 
 ### 1. Screenshot 1 – Evidence Identification and Hashing
@@ -180,4 +182,3 @@ The investigation is ongoing, with further examination of image metadata and add
 ### 4. Screenshot 4 – Video Metadata Extraction
 
 ![Video Metadata Extraction](screenshots/20261210_162616.jpg)
-
