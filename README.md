@@ -160,24 +160,20 @@ It also demonstrates the importance of evidence preservation, cryptographic hash
 The investigation is ongoing, with further examination of image metadata and additional forensic properties planned.
 
 
-## Practical Screenshots
+### Practical Screenshots
 
 ### 1. Evidence Identification and Hashing
 
-![Evidence Identification](https://github.com/ferryllogada-tech/Linux-Digital-Forensics-Lab/blob/main/screenshots/20261210_162249_edited.jpg?raw=true)
+![Evidence Identification](20261210_162249_edited.jpg)
 
 ### 2. Creating Working Copies
 
-![Working Copies](https://github.com/ferryllogada-tech/Linux-Digital-Forensics-Lab/blob/main/screenshots/20261210_162320_edited.jpg?raw=true)
+![Working Copies](20261210_162320_edited.jpg)
 
 ### 3. PNG Metadata Extraction
 
-![PNG Metadata](https://github.com/ferryllogada-tech/Linux-Digital-Forensics-Lab/blob/main/screenshots/20261210_162431.jpg?raw=true)
+![PNG Metadata](20261210_162431.jpg)
 
 ### 4. Video Metadata Extraction
 
-![Video Metadata](https://github.com/ferryllogada-tech/Linux-Digital-Forensics-Lab/blob/main/screenshots/20261210_162616.jpg?raw=true)
----
-
----
-
+![Video Metadata](20261210_162616.jpg)
